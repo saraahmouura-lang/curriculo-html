@@ -3,19 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Curriculo Sarah Maria</title>
+   CURRICULO SARAH MARIA
 
 </head>
 <body>
    <center>
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO-zF8r7_1zggjpFuGPkMaQUf9XJtGNv5ioHNCzKOxWYjV369_NrJsX4fFyevserCjSuLeoAjzCmIs0PJOLWBhg8Avk35PC4ZPBoEsNB5acw
-    " alt="">
+   </center> <img src="https://i.pinimg.com/originals/ba/93/2a/ba932a4d86f025584bfcad8bdd216c79.gif"alt=" "></center>
 <h2>Sarah Maria</h2>
-brasileira, 15 anos, solteira, rua pedro americo 49
-<hr> <style></style> 
-<p>objetivo: cumprir meu trabalho com excelência, e agregar nas atividades da empresa</p>
-<hr> <style></style>AdiAdicionar arquivos via upload
-Adicionar arquivos via upload
+Brasileira, 15 anos, solteira, rua pedro americo 49
+
+   </center>    
+</p>OBJETIVO: cumprir meu trabalho com excelência, e agregar nas atividades da empresa</p>
+
+   </center>
+    <p>FORMAÇÃO:
+        <ol>
+            <li> curso de informática</li> 
+            <li> marketing na uece</li>
+            <li>faculdade em direito</li>
+            <li> doutorado psicologia</li>
+        </ol>
+    </p>
+
 <p> CURSOS E TREINAMENTOS:
     <ul>
         <li>programadora</li>
